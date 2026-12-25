@@ -1,0 +1,2 @@
+GEREPATCH|202612251459|Faces novas do Barcelona
+GEREPATCH_26.cpk|1604095240|dd7845bf2bd8d347cfa3cb7a5c6eaca70b81643cd4315fffcb6b81d9ac0035c1|https://github.com/gjfootball29-source/gerepatch/releases/download/p1/GEREPATCH_26.cpk
