@@ -1,4 +1,4 @@
-APP|70|b70|https://gjfootball.blogspot.com/2026/12/pes2017-port-nativo-para-android-versao.html
+APP|71|b71|https://github.com/gjfootball29-source/gerepatch/releases/download/app-b71/Pes2017-V1-GJFOOTBALL-b71.apk
 • Novo perfil ULTRA LEVE para celular fraco
 • Perfil Baixo corrigido: agora é mais leve
-• Depois de instalar: Configurações > Imagem > ULTRA LEVE
+• O botão ATUALIZAR já baixa o app direto
