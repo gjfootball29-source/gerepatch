@@ -1,0 +1,4 @@
+APP|71|b71|https://github.com/gjfootball29-source/gerepatch/releases/download/app-b71/Pes2017-V1-GJFOOTBALL-b71.apk
+• Novo perfil ULTRA LEVE para celular fraco
+• Perfil Baixo corrigido: agora é mais leve
+• O botão ATUALIZAR já baixa o app direto
