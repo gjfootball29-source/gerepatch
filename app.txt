@@ -1,5 +1,4 @@
-APP|69|b69|https://gjfootball.blogspot.com/2026/12/pes2017-port-nativo-para-android-versao.html
-• O app avisa quando sai versão nova
-• Replays com menos falhas na imagem
-• Quadro de FPS no topo, sem tapar o placar
-• Novas opções de qualidade de imagem
+APP|70|b70|https://gjfootball.blogspot.com/2026/12/pes2017-port-nativo-para-android-versao.html
+• Novo perfil ULTRA LEVE para celular fraco
+• Perfil Baixo corrigido: agora é mais leve
+• Depois de instalar: Configurações > Imagem > ULTRA LEVE
